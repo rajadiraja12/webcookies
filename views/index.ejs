@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Cookies Terbaik - Contoh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Palet warna kustom yang lebih hangat (cokelat/krem) */
+        .bg-cookie-brown { background-color: #6F4E37; } /* Kopi/Cokelat Tua */
+        .text-cookie-accent { color: #D2691E; } /* Cokelat Terang/Gula Merah */
+        .bg-cookie-light { background-color: #ffe570; } /* Krem/Adonan */
+
+        /* Gaya Kustom untuk Transisi Cookie Bar */
+        .cookie-bar-hidden {
+            transform: translateY(100%);
+            transition: transform 0.5s ease-out;
+        }
+        .cookie-bar-visible {
+            transform: translateY(0);
+            transition: transform 0.5s ease-in;
+        }
+    </style>
+</head>
+<body class="bg-cookie-light font-sans text-gray-800">
+
+    <header class="bg-white shadow-lg sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-cookie-brown tracking-wider">
+                🍪 Project Contoh
+            </h1>
+            <nav class="space-x-6 hidden md:flex">
+                <a href="#produk" class="text-gray-600 hover:text-cookie-accent transition duration-150 font-medium">Produk Kami</a>
+                <a href="#testimoni" class="text-gray-600 hover:text-cookie-accent transition duration-150 font-medium">Testimoni</a>
+                <a href="/login" class="bg-gray-800 text-white px-5 py-2 rounded-full hover:bg-[#A0522D] transition duration-150 shadow-md">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="py-24 md:py-32 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1577709327572-c2e008a699c8?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+        <div class="max-w-7xl mx-auto px-4 text-center bg-white bg-opacity-90 p-8 rounded-xl shadow-2xl backdrop-blur-sm max-w-3xl">
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-4 leading-tight text-cookie-brown">
+                Gigitan Manis <span class="text-cookie-accent block mt-2">yang Akan Membuat Hari Anda Sempurna</span>
+            </h2>
+            <p class="text-xl mb-8 text-gray-700 font-medium">
+                Cookies Panggang Segar Setiap Hari. Dibuat dengan cinta, bahan premium, dan resep rahasia keluarga.
+            </p>
+            <a href="#produk" id="pesan" class="bg-gray-800 text-white font-bold px-10 py-4 rounded-full text-lg hover:bg-[#A0522D] transition duration-300 shadow-xl transform hover:scale-105 inline-block ring-4 ring-cookie-accent ring-opacity-50">
+                Lihat Varian Rasa Kami!
+            </a>
+        </div>
+    </section>
+
+    <section id="produk" class="py-16 bg-cookie-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl font-bold text-center mb-16 text-cookie-brown">Favorit Pelanggan Kami</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <img class="w-full h-56 object-cover" src="https://images.unsplash.com/photo-1598373307223-5e771b96a4b1?q=80&w=1974&auto=format&fit=crop" alt="Chocolate Chip Cookies">
+                    <div class="p-6 text-center">
+                        <h4 class="text-2xl font-semibold mb-2 text-cookie-brown">The Classic Choco Chip</h4>
+                        <p class="text-gray-600 mb-4">Lumeran cokelat premium dengan taburan garam laut halus. Rasakan kehangatan tradisional.</p>
+                        <span class="text-2xl font-bold text-cookie-accent">Rp 15.000/pcs</span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <img class="w-full h-56 object-cover" src="https://images.unsplash.com/photo-1589382200251-5c073400d5a3?q=80&w=2070&auto=format&fit=crop" alt="Red Velvet Cookies">
+                    <div class="p-6 text-center">
+                        <h4 class="text-2xl font-semibold mb-2 text-cookie-brown">Red Velvet Cream Cheese</h4>
+                        <p class="text-gray-600 mb-4">Kue merah lembut dengan isian krim keju yang dingin dan sedikit asam.</p>
+                        <span class="text-2xl font-bold text-cookie-accent">Rp 18.000/pcs</span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <img class="w-full h-56 object-cover" src="https://images.unsplash.com/photo-1563810141648-fb9e224e7724?q=80&w=1974&auto=format&fit=crop" alt="Oatmeal Raisin Cookies">
+                    <div class="p-6 text-center">
+                        <h4 class="text-2xl font-semibold mb-2 text-cookie-brown">Oatmeal Kismis Madu</h4>
+                        <p class="text-gray-600 mb-4">Pilihan lebih sehat dengan gandum, kismis, dan sentuhan manis madu murni.</p>
+                        <span class="text-2xl font-bold text-cookie-accent">Rp 14.000/pcs</span>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="#" class="bg-cookie-brown text-white font-bold px-8 py-3 rounded-lg hover:bg-[#5C3F2A] transition duration-300">
+                    Lihat Semua Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimoni" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12 text-cookie-brown">Apa Kata Mereka?</h3>
+            <blockquote class="p-8 bg-cookie-light rounded-xl shadow-inner border-l-4 border-cookie-accent">
+                <p class="text-xl italic mb-4 text-gray-700">"Ini adalah cookies terenak yang pernah saya coba! Crunchy di luar, chewy di dalam. Benar-benar sesuai dengan deskripsinya. Pelayanan cepat dan pengemasan rapi. Akan langganan terus!"</p>
+                <footer class="font-semibold text-right text-gray-600">- Sarah P., Jakarta</footer>
+            </blockquote>
+        </div>
+    </section>
+
+    <footer class="bg-cookie-brown text-white py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p>&copy; <%= new Date().getFullYear() %> Contoh. Manisnya Hidup Dimulai Di Sini.</p>
+            <div class="mt-2 space-x-4 text-sm">
+                <a href="#" class="hover:text-cookie-accent">Kebijakan Privasi</a>
+                <a href="#" class="hover:text-cookie-accent">Kontak Kami</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cookie-consent-bar" class="fixed bottom-0 left-0 right-0 p-4 bg-gray-900 text-white z-50 shadow-2xl flex flex-col sm:flex-row justify-between items-center cookie-bar-hidden">
+        <div class="mb-2 sm:mb-0">
+            <p class="text-sm">
+                Situs kami menggunakan **cookie** (bukan kue cokelat) untuk meningkatkan pengalaman navigasi Anda. Dengan melanjutkan, Anda menyetujui kebijakan kami.
+                <a href="#" class="text-cookie-accent underline ml-1 hover:text-white">Pelajari Kebijakan</a>
+            </p>
+        </div>
+        <button id="accept-cookies" class="bg-cookie-accent text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-[#A0522D] transition duration-150 w-full sm:w-auto mt-2 sm:mt-0">
+            Saya Mengerti
+        </button>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cookieName = 'cookie_consent_accepted';
+            const cookieBar = document.getElementById('cookie-consent-bar');
+            const acceptButton = document.getElementById('accept-cookies');
+
+            // --- Fungsi Utilitas Cookie ---
+            function getCookie(name) {
+                const nameEQ = name + "=";
+                const ca = document.cookie.split(';');
+                for(let i = 0; i < ca.length; i++) {
+                    let c = ca[i];
+                    while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+                    if (c.indexOf(nameEQ) === 0) return c.substring(nameEQ.length, c.length);
+                }
+                return null;
+            }
+
+            function setCookie(name, value, days) {
+                let expires = "";
+                if (days) {
+                    const date = new Date();
+                    date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                    expires = "; expires=" + date.toUTCString();
+                }
+                document.cookie = name + "=" + (value || "")  + expires + "; path=/; Secure; SameSite=Lax";
+            }
+
+            // --- Logika Cookie Consent ---
+            const consentGiven = getCookie(cookieName);
+
+            if (!consentGiven) {
+                cookieBar.classList.remove('cookie-bar-hidden');
+                cookieBar.classList.add('cookie-bar-visible');
+            } else {
+                cookieBar.style.display = 'none'; 
+            }
+
+            acceptButton.addEventListener('click', () => {
+                setCookie(cookieName, 'true', 365); 
+                
+                cookieBar.classList.remove('cookie-bar-visible');
+                cookieBar.classList.add('cookie-bar-hidden');
+
+                setTimeout(() => {
+                    cookieBar.style.display = 'none';
+                }, 500); 
+            });
+        });
+    </script>
+</body>
+</html>

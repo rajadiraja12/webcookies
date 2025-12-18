@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Admin & Member</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="bg-white p-8 rounded-lg shadow-2xl w-full max-w-md border-t-4 border-red-500">
+        <h1 class="text-3xl font-bold text-gray-800 mb-2 text-center">Admin & Member Login</h1>
+        <p class="text-sm text-center text-gray-500 mb-6">Masuk untuk mengakses Dashboard Anda.</p>
+
+        <% if (message) { %>
+            <p class="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded mb-4 text-sm"><%= message %></p>
+        <% } %>
+
+        <form action="/login" method="POST" class="space-y-4">
+            <div>
+                <label for="username" class="block text-sm font-medium text-gray-700 mb-1">Username:</label>
+                <input type="text" id="username" name="username" required
+                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-red-500 focus:border-red-500">
+            </div>
+            <div>
+                <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Password:</label>
+                <input type="password" id="password" name="password" required
+                       class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-red-500 focus:border-red-500">
+            </div>
+            <button type="submit"
+                    class="w-full py-2 px-4 bg-red-600 text-white font-semibold rounded-lg hover:bg-red-700 transition duration-300 shadow-md">
+                Masuk
+            </button>
+        </form>
+        
+        <p class="mt-6 text-center text-sm text-gray-600">
+            Belum punya akun? 
+            <a href="/register" class="font-medium text-amber-500 hover:text-amber-600">Daftar Member di sini</a>.
+        </p>
+    </div>
+</body>
+</html>
